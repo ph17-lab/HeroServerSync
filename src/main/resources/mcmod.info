@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "heropacksync",
+    "name": "HeroPackSync",
+    "description": "Sincronização inteligente de HeroPacks para Fisk Heroes (1.7.10). Evita 'Reloading Hero Pack' quando não é necessário.",
+    "version": "1.7.10-1.0.0",
+    "mcversion": "1.7.10",
+    "url": "https://example.com/heropacksync",
+    "authorList": ["ph17-lab"],
+    "credits": "Desenvolvido para servidores Fisk Heroes",
+    "logoFile": "assets/heropacksync/logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
